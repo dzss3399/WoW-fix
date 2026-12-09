@@ -93,18 +93,18 @@
     },
     {
       "type": "wireguard",
-      "server": "188.114.99.114",
-      "server_port": 2408,
+      "server": "188.114.99.188",
+      "server_port": 908,
       "local_address": [
         "172.16.0.2/32",
         "2606:4700:110:846c:e510:bfa1:ea9f:5247/128"
       ],
-      "private_key": "yHlgau5gV/Ts3S4navGXpjsdgkre98m96HMODoQjmlA=",
+      "private_key": "yDWY9WFhIvoWKCw5mH5vg7CvTzQrstWxM5jH7Uciokw=",
       "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
       "reserved": [
-        174,
-        49,
-        54
+        135,
+        208,
+        132
       ],
       "mtu": 1300,
       "workers": 2,
@@ -117,18 +117,18 @@
     },
     {
       "type": "wireguard",
-      "server": "188.114.97.231",
-      "server_port": 864,
+      "server": "188.114.99.91",
+      "server_port": 880,
       "local_address": [
         "172.16.0.2/32",
         "2606:4700:110:846c:e510:bfa1:ea9f:5247/128"
       ],
-      "private_key": "2KC+WwX1kXk/zMeH8U9RCo0XffNxa9B0f3MOjfndi3U=",
+      "private_key": "iHJC9DueiA/j8bbmtkaqsIsVQBDTUnTJlyVsJW0zlFk=",
       "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
       "reserved": [
+        125,
         68,
-        89,
-        139
+        157
       ],
       "mtu": 1300,
       "workers": 2,
