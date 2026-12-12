@@ -58,11 +58,11 @@
         "172.16.0.2/32",
         "2606:4700:110:846c:e510:bfa1:ea9f:5247/128"
       ],
-      "private_key": "WPQ6105jgBVBan/TDbBL5r5/DhhaKJy0GjMOg+zj5VI=",
+      "private_key": "yJBJr7Evq/C3bRBTTfszFSOJ18WI+6B84EVcodaEA34=",
       "peers": [
         {
-          "address": "188.114.99.184",
-          "port": 1074,
+          "address": "188.114.96.13",
+          "port": 942,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "allowed_ips": [
             "0.0.0.0/0",
@@ -70,9 +70,9 @@
           ],
           "persistent_keepalive_interval": 30,
           "reserved": [
-            245,
-            141,
-            144
+            179,
+            222,
+            82
           ]
         }
       ],
@@ -88,11 +88,11 @@
         "172.16.0.2/32",
         "2606:4700:110:846c:e510:bfa1:ea9f:5247/128"
       ],
-      "private_key": "SN8Ho0uxcHbQ4bsviKoGF04YBhcXQWnpGjGFMMZkxFM=",
+      "private_key": "0K1dz2hETErYr1ibJYXFgUqVlXOIOQqaSI6K8Eb0qE4=",
       "peers": [
         {
-          "address": "188.114.98.242",
-          "port": 854,
+          "address": "188.114.97.65",
+          "port": 1074,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "allowed_ips": [
             "0.0.0.0/0",
@@ -100,9 +100,9 @@
           ],
           "persistent_keepalive_interval": 30,
           "reserved": [
-            174,
-            198,
-            79
+            252,
+            72,
+            58
           ]
         }
       ],
