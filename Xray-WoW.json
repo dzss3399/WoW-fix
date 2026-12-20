@@ -85,16 +85,16 @@
           "mtu": 1300,
           "peers": [
             {
-              "endpoint": "162.159.192.133:3138",
+              "endpoint": "162.159.192.213:8886",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
             }
           ],
           "reserved": [
-            107,
-            156,
-            33
+            37,
+            231,
+            67
           ],
-          "secretKey": "oAXQ9tbvud3hWx6u1UwEglaocYBc2tiSsBlIYnKY0Gc=",
+          "secretKey": "6CLXTA3wnBprV5T3IoQxtL5UILfqsqXoFFV78l+6mkI=",
           "keepAlive": 10,
           "wnoise": "quic",
           "wnoisecount": "10-15",
@@ -118,16 +118,16 @@
           "mtu": 1300,
           "peers": [
             {
-              "endpoint": "162.159.192.166:8742",
+              "endpoint": "188.114.99.13:4177",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
             }
           ],
           "reserved": [
-            76,
-            66,
-            176
+            64,
+            103,
+            131
           ],
-          "secretKey": "GMty1QMH8aA4tkG9x/xlLh8v/c9zlJG8OD+hXolTiHM=",
+          "secretKey": "kJXoda0kFTq5lHRHYbFYP21PdnVfQwPGp3L5rmVdvlk=",
           "keepAlive": 10,
           "wnoise": "quic",
           "wnoisecount": "10-15",
@@ -306,16 +306,16 @@
           "mtu": 1300,
           "peers": [
             {
-              "endpoint": "162.159.192.133:3138",
+              "endpoint": "162.159.192.213:8886",
               "publicKey": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
             }
           ],
           "reserved": [
-            107,
-            156,
-            33
+            37,
+            231,
+            67
           ],
-          "secretKey": "oAXQ9tbvud3hWx6u1UwEglaocYBc2tiSsBlIYnKY0Gc=",
+          "secretKey": "6CLXTA3wnBprV5T3IoQxtL5UILfqsqXoFFV78l+6mkI=",
           "keepAlive": 10,
           "wnoise": "quic",
           "wnoisecount": "10-15",
